@@ -1,1 +1,0 @@
-# qa-ecommerce-playwright-ts
